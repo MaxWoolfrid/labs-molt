@@ -144,6 +144,8 @@ fi
 # Use $REPO_ROOT, not $SCRIPT_DIR — Slurm copies the submitted wrapper to its
 # spool directory, so $SCRIPT_DIR points there and the launcher isn't co-located.
 # === Inlined launcher ===
+# Snapshot caller-wrapper positional args before `set --` clears $@.
+_FWD_ARGS=("$@")
 set --
 set -x
 
@@ -512,7 +514,7 @@ if [ -n "${WANDB_API_KEY:-}" ]; then
 fi
 
 # Forward any positional args from caller wrappers (e.g. --fsdp.packing_samples).
-RL_ARGS+=("$@")
+RL_ARGS+=("${_FWD_ARGS[@]+"${_FWD_ARGS[@]}"}")
 
 printf -v RL_ARGS_Q " %q" "${RL_ARGS[@]}"
 
