@@ -306,3 +306,13 @@ These principles guide every labs-molt API change.
 8. **Deprecate gracefully** — add `Sunset` header, support at least one minor release
 
 Violation? Open a PR review comment.
+
+
+## How to Contribute
+1. Fork this repository
+2. Create a feature branch: `git checkout -b feature/awesome-feature`
+3. Commit your changes with clear messages
+4. Open a PR against the main branch
+5. Respond to review comments
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
