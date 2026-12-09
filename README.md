@@ -281,3 +281,12 @@ signed off with `git commit -s`, per the
 
 [Apache License 2.0](LICENSE). Copyright and third-party attributions are in [NOTICE](NOTICE) and
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+
+## ⚠️ Disclaimer
+This project is for educational and security research only.
+You must comply with all applicable laws and terms of service.
+Unauthorized access to systems is strictly prohibited.
+The author assumes no liability for misuse.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
